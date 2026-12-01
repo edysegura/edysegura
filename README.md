@@ -4,8 +4,6 @@ As a Fullstack Software Engineer, I'm driven by a passion for crafting intuitive
 
 <br/>
 
-[![AVS1508's GitHub Stats](https://github-readme-stats.vercel.app/api?username=edysegura&show_icons=true)](https://github.com/edysegura)
-
 <h3> 🤝🏻 Be in touch </h3>
 
 <p>
