@@ -2,8 +2,6 @@
 
 As a Fullstack Software Engineer, I'm driven by a passion for crafting intuitive and impactful solutions that simplify everyday life.
 
-<br/>
-
 <h3> 🤝🏻 Be in touch </h3>
 
 <p>
